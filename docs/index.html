@@ -8,26 +8,48 @@
 </head>
 <body>
   <header class="top">
-    <div class="logo">trilha<span>-vagas</span></div>
+    <div class="brand">
+      <span class="mark" aria-hidden="true">tv</span>
+      <span class="wordmark">trilha-vagas</span>
+    </div>
     <div class="agent-status" id="agentStatus">Agente ativo · carregando vagas…</div>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <div class="kicker">Seu agente caçou vagas hoje</div>
-        <h1 id="headline">Carregando…</h1>
-        <p class="sub">O agente varre o catálogo, descarta o que não combina com seu perfil e traz só o que faz sentido — ranqueado por aderência, com o motivo de cada recomendação. Você só clica em candidatar-se.</p>
+        <div class="kicker">Seu agente de candidaturas</div>
+        <h1 id="headline">Suas próximas vagas já foram encontradas.</h1>
+        <p class="sub" id="subline">O agente lê as vagas do dia, descarta o que não combina com o seu perfil e guarda aqui só as que merecem o seu clique — cada uma com o motivo da recomendação.</p>
+        <div class="cta-row">
+          <a class="btn-amber" href="#feed">Ver as vagas de hoje <span aria-hidden="true">→</span></a>
+          <a class="btn-outline" href="#como">Como o agente funciona</a>
+        </div>
         <div class="counters" id="counters"></div>
         <div class="filters" id="filters" aria-label="Filtros do perfil"></div>
       </div>
-      <article class="best" id="bestCard" aria-live="polite"></article>
+      <article class="preview" id="bestCard" aria-live="polite"></article>
     </section>
 
-    <section class="feedwrap">
-      <h2>As próximas do ranking <small>o agente já leu, pontuou e ordenou</small></h2>
+    <section class="feedwrap" id="feed">
+      <div class="section-head">
+        <div class="kicker">O agente já leu, pontuou e ordenou</div>
+        <h2>As próximas do ranking</h2>
+      </div>
       <div class="grid" id="feedGrid"></div>
       <div class="filtered" id="filteredExample"></div>
+    </section>
+
+    <section class="how" id="como">
+      <div class="section-head">
+        <div class="kicker">Sem garimpo, sem planilha</div>
+        <h2>Como o agente trabalha por você</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><span>1</span><h3>Ele lê tudo</h3><p>Varre o catálogo do dia e descarta o que foge do seu perfil: área, nível, cidade e piso salarial.</p></div>
+        <div class="step"><span>2</span><h3>Ele explica o porquê</h3><p>Cada vaga recomendada traz o score de aderência e os motivos — skills que casam, local e salário.</p></div>
+        <div class="step"><span>3</span><h3>Você só clica</h3><p>Um clique e o agente prepara, envia e acompanha. Quando cai um teste técnico, ele para e avisa: essa parte é sua.</p></div>
+      </div>
     </section>
 
     <section class="strip" id="candidaturas">
@@ -44,6 +66,7 @@
     <footer class="honest" id="honesty"></footer>
   </main>
 
+  <a class="sticky-cta" href="#feed">Ver vagas de hoje <span aria-hidden="true">→</span></a>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="app.js"></script>

@@ -127,18 +127,25 @@ function renderBest(appliedJob) {
   const best = appliedJob || availableFeed()[0];
   const el = $("bestCard");
   if (!best) {
-    el.innerHTML = '<div class="lbl">Agente</div><h3>Você já se candidatou a todas as recomendadas.</h3><div class="meta">O agente continua monitorando novas vagas.</div>';
+    el.innerHTML =
+      '<div class="frame-bar"><i></i><i></i><i></i> Agente · hoje</div>' +
+      '<div class="sheet"><div class="lbl">Agente</div>' +
+      "<h3>Você já se candidatou a todas as recomendadas.</h3>" +
+      '<div class="meta">O agente continua monitorando novas vagas para você.</div></div>';
     return;
   }
   const sent = appliedIds().has(best.id);
   el.innerHTML =
-    '<div class="lbl">Melhor vaga do dia pra você</div>' +
-    '<div class="big">' + best.score + "<small>% de aderência</small></div>" +
-    "<h3>" + esc(best.titulo) + " — " + esc(best.empresa) + "</h3>" +
-    '<div class="meta">' + metaHtml(best) + "</div>" +
-    fatoresHtml(best, 4) +
-    '<button class="btn' + (sent ? " sent" : "") + '" data-apply="' + best.id + '"' + (sent ? " disabled" : "") + ">" +
-    (sent ? "Enviada ✓" : "Candidatar-se agora") + "</button>";
+    '<div class="frame-bar"><i></i><i></i><i></i> Melhor vaga do dia · selecionada pelo agente</div>' +
+    '<div class="sheet">' +
+      '<div class="lbl">Aderência ao seu perfil</div>' +
+      '<div class="big">' + best.score + "<small>% de aderência</small></div>" +
+      "<h3>" + esc(best.titulo) + " — " + esc(best.empresa) + "</h3>" +
+      '<div class="meta">' + metaHtml(best) + "</div>" +
+      fatoresHtml(best, 4) +
+    "</div>" +
+    '<div class="apply-row"><button class="btn' + (sent ? " sent" : "") + '" data-apply="' + best.id + '"' + (sent ? " disabled" : "") + ">" +
+    (sent ? "Enviada ✓" : 'Candidatar-se agora <span aria-hidden="true">→</span>') + "</button></div>";
   bindApply(el);
 }
 
@@ -151,7 +158,7 @@ function renderFeed() {
       '<div class="meta">' + metaHtml(job) + "</div>" +
       fatoresHtml(job, 3) +
       '<div class="skills">' + job.skills.map((s) => "<span>" + esc(s) + "</span>").join("") + "</div>" +
-      '<button class="btn" data-apply="' + job.id + '">Candidatar-se</button>' +
+      '<button class="btn" data-apply="' + job.id + '">Candidatar-se <span aria-hidden="true">→</span></button>' +
     "</article>"
   ).join("");
   bindApply($("feedGrid"));
@@ -223,7 +230,7 @@ function applyTo(job, btn) {
   setTimeout(() => {
     btn.classList.remove("preparing");
     btn.classList.add("sent");
-    btn.textContent = "Enviada ✓";
+    btn.innerHTML = "Enviada ✓";
 
     const app = {
       vaga_id: job.id, empresa: job.empresa, titulo: job.titulo,
@@ -257,8 +264,10 @@ async function init() {
   }
 
   const c = DATA.contadores;
-  $("headline").innerHTML = c.analisadas + " vagas lidas.<br>" + c.recomendadas +
-    " valem seu clique.<br><em>Você só clica.</em>";
+  $("headline").innerHTML = "Suas próximas vagas<br>já foram <em>encontradas.</em>";
+  $("subline").innerHTML = "O agente leu <b>" + c.analisadas + " vagas</b> hoje, descartou " + c.filtradas +
+    " que não combinam com o seu perfil e guardou aqui as <b>" + c.recomendadas +
+    " que merecem o seu clique</b> — cada uma com o motivo da recomendação. Você só clica em candidatar-se.";
   $("agentStatus").innerHTML = '<span class="dot"></span>Agente ativo · <b>' + c.analisadas +
     " vagas analisadas hoje</b> · " + c.recomendadas + " combinam com você";
 
