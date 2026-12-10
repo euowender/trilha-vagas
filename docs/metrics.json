@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "features": [
+    "skill_match",
+    "level_target",
+    "location_ok",
+    "salary_ok",
+    "family_fit",
+    "negative_signals",
+    "has_salary_info",
+    "data_or_ai_focus"
+  ],
+  "dados": "100% simulados: empresas, vagas, perfil e desfechos fictícios gerados com seed fixa. Nenhum dado real de candidato ou de empresa é usado.",
+  "treino": {
+    "n_total": 600,
+    "test": {
+      "tp": 122,
+      "fp": 28,
+      "tn": 0,
+      "fn": 0,
+      "precision": 0.8133,
+      "recall": 1.0,
+      "f1": 0.8971,
+      "accuracy": 0.8133,
+      "auc": 0.8201,
+      "n": 150,
+      "positives": 122
+    },
+    "caveat": "Labels are simulated process outcomes drawn from a latent advancement probability plus 8% label noise. Metrics describe the simulated benchmark, not real hiring outcomes. The score is a prioritization aid."
+  },
+  "catalogo": {
+    "vagas": 72,
+    "analisadas": 72,
+    "filtradas": 48,
+    "recomendadas": 24
+  },
+  "model": {
+    "weights": [
+      0.5431099460626618,
+      0.20077341735590673,
+      0.006151975528773333,
+      0.14647257759253896,
+      0.855316258961696,
+      -0.5445320459464135,
+      0.0473867176026986,
+      0.17348703876532817
+    ],
+    "bias": 0.17790730897681029
+  }
+}

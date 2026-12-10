@@ -1,0 +1,42 @@
+{
+  "nome": "Candidata(o) Tech — perfil simulado",
+  "resumo": "Desenvolvedor(a) júnior em início de carreira, foco em desenvolvimento de sistemas, IA aplicada e dados.",
+  "skills": [
+    "python",
+    "java",
+    "react",
+    "javascript",
+    "sql",
+    "inteligencia artificial",
+    "machine learning",
+    "dados",
+    "power bi",
+    "excel",
+    "git",
+    "apis rest",
+    "testes automatizados"
+  ],
+  "cidade": "São Paulo/SP",
+  "modalidades": [
+    "remoto",
+    "hibrido",
+    "presencial"
+  ],
+  "pretensao": {
+    "estagio": 2500,
+    "clt": 2500,
+    "pj": 3500
+  },
+  "familias_alvo": [
+    "desenvolvimento",
+    "ia",
+    "dados",
+    "sistemas",
+    "qa",
+    "devops"
+  ],
+  "niveis_alvo": [
+    "estagio",
+    "junior"
+  ]
+}

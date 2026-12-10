@@ -1,0 +1,1289 @@
+{
+  "gerado_por": "agente trilha-vagas (busca simulada sobre catálogo simulado)",
+  "dados_simulados": true,
+  "perfil": {
+    "nome": "Candidata(o) Tech — perfil simulado",
+    "resumo": "Desenvolvedor(a) júnior em início de carreira, foco em desenvolvimento de sistemas, IA aplicada e dados.",
+    "skills": [
+      "python",
+      "java",
+      "react",
+      "javascript",
+      "sql",
+      "inteligencia artificial",
+      "machine learning",
+      "dados",
+      "power bi",
+      "excel",
+      "git",
+      "apis rest",
+      "testes automatizados"
+    ],
+    "cidade": "São Paulo/SP",
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "pretensao": {
+      "estagio": 2500,
+      "clt": 2500,
+      "pj": 3500
+    },
+    "familias_alvo": [
+      "desenvolvimento",
+      "ia",
+      "dados",
+      "sistemas",
+      "qa",
+      "devops"
+    ],
+    "niveis_alvo": [
+      "estagio",
+      "junior"
+    ]
+  },
+  "contadores": {
+    "analisadas": 72,
+    "filtradas": 48,
+    "recomendadas": 24
+  },
+  "feed": [
+    {
+      "id": "vaga-009",
+      "empresa": "Mapa Vivo",
+      "titulo": "Analista de Dados Júnior",
+      "familia": "dados",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": null,
+      "skills": [
+        "sql",
+        "python",
+        "power bi",
+        "excel",
+        "dados"
+      ],
+      "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em sql, python, power bi, excel, dados e disponibilidade para trabalho em equipe.",
+      "publicada_dias_atras": 3,
+      "simulada": true,
+      "score": 88,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: dados, excel, power bi, python, sql",
+          "peso": 0.9
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário não anunciado (neutro)",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: dados",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-053",
+      "empresa": "Nexo Cloud",
+      "titulo": "Analista de Dados Júnior",
+      "familia": "dados",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "São Paulo/SP",
+      "modalidade": "hibrido",
+      "salario_brl": 2600,
+      "skills": [
+        "sql",
+        "python",
+        "power bi",
+        "excel",
+        "dados"
+      ],
+      "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em sql, python, power bi, excel, dados e disponibilidade para trabalho em equipe.",
+      "publicada_dias_atras": 5,
+      "simulada": true,
+      "score": 88,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: dados, excel, power bi, python, sql",
+          "peso": 0.9
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: São Paulo/SP (hibrido)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 2,600 (CLT) — acima do piso de R$ 2,500",
+          "peso": 0.52
+        },
+        {
+          "texto": "Família alvo: dados",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-031",
+      "empresa": "Onda Bank Digital",
+      "titulo": "Analista de Dados Júnior",
+      "familia": "dados",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": null,
+      "skills": [
+        "sql",
+        "python",
+        "power bi",
+        "excel",
+        "dados"
+      ],
+      "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: sql, python, power bi, excel, dados.",
+      "publicada_dias_atras": 16,
+      "simulada": true,
+      "score": 88,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: dados, excel, power bi, python, sql",
+          "peso": 0.9
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário não anunciado (neutro)",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: dados",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-028",
+      "empresa": "NuvemPay",
+      "titulo": "Analista de IA Júnior",
+      "familia": "ia",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "São Paulo/SP",
+      "modalidade": "presencial",
+      "salario_brl": 4700,
+      "skills": [
+        "python",
+        "machine learning",
+        "dados"
+      ],
+      "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, machine learning, dados.",
+      "publicada_dias_atras": 17,
+      "simulada": true,
+      "score": 88,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: dados, machine learning, python",
+          "peso": 0.7
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: São Paulo/SP (presencial)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 4,700 (CLT) — acima do piso de R$ 2,500",
+          "peso": 0.94
+        },
+        {
+          "texto": "Família alvo: ia",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-010",
+      "empresa": "Lume Health",
+      "titulo": "Analista de BI Júnior",
+      "familia": "dados",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": 3400,
+      "skills": [
+        "sql",
+        "power bi",
+        "excel",
+        "dados"
+      ],
+      "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em sql, power bi, excel, dados e vontade de aprender com mentoria.",
+      "publicada_dias_atras": 23,
+      "simulada": true,
+      "score": 88,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: dados, excel, power bi, sql",
+          "peso": 0.8
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 3,400 (CLT) — acima do piso de R$ 2,500",
+          "peso": 0.68
+        },
+        {
+          "texto": "Família alvo: dados",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-050",
+      "empresa": "Sinal Verde Tech",
+      "titulo": "Analista de IA Júnior",
+      "familia": "ia",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": 4400,
+      "skills": [
+        "python",
+        "machine learning",
+        "dados",
+        "sql",
+        "kotlin"
+      ],
+      "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em python, machine learning, dados, sql, kotlin e disponibilidade para trabalho em equipe.",
+      "publicada_dias_atras": 27,
+      "simulada": true,
+      "score": 88,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: dados, machine learning, python, sql",
+          "peso": 0.72
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 4,400 (CLT) — acima do piso de R$ 2,500",
+          "peso": 0.88
+        },
+        {
+          "texto": "Família alvo: ia",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-072",
+      "empresa": "Viva Agro Tech",
+      "titulo": "Analista de IA Júnior",
+      "familia": "ia",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "São Paulo/SP",
+      "modalidade": "hibrido",
+      "salario_brl": 2600,
+      "skills": [
+        "python",
+        "machine learning",
+        "dados",
+        "sql"
+      ],
+      "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, machine learning, dados, sql.",
+      "publicada_dias_atras": 28,
+      "simulada": true,
+      "score": 88,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: dados, machine learning, python, sql",
+          "peso": 0.8
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: São Paulo/SP (hibrido)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 2,600 (CLT) — acima do piso de R$ 2,500",
+          "peso": 0.52
+        },
+        {
+          "texto": "Família alvo: ia",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-067",
+      "empresa": "Tijolo Digital",
+      "titulo": "Desenvolvedor(a) Full Stack Júnior",
+      "familia": "desenvolvimento",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "São Paulo/SP",
+      "modalidade": "presencial",
+      "salario_brl": 5500,
+      "skills": [
+        "python",
+        "react",
+        "javascript",
+        "sql",
+        "apis rest",
+        "git"
+      ],
+      "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, react, javascript, sql, apis rest, git.",
+      "publicada_dias_atras": 29,
+      "simulada": true,
+      "score": 88,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: apis rest, git, javascript, python, react, sql",
+          "peso": 1.0
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: São Paulo/SP (presencial)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 5,500 (CLT) — acima do piso de R$ 2,500",
+          "peso": 1.0
+        },
+        {
+          "texto": "Família alvo: desenvolvimento",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-034",
+      "empresa": "Lume Health",
+      "titulo": "Analista de Sistemas Júnior",
+      "familia": "sistemas",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": 5200,
+      "skills": [
+        "sql",
+        "java",
+        "excel",
+        "git"
+      ],
+      "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em sql, java, excel, git e vontade de aprender com mentoria.",
+      "publicada_dias_atras": 19,
+      "simulada": true,
+      "score": 87,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: excel, git, java, sql",
+          "peso": 0.8
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 5,200 (CLT) — acima do piso de R$ 2,500",
+          "peso": 1.0
+        },
+        {
+          "texto": "Família alvo: sistemas",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-038",
+      "empresa": "Sopro Seguros Tech",
+      "titulo": "Analista DevOps Júnior",
+      "familia": "devops",
+      "nivel": "junior",
+      "contrato": "pj",
+      "local": "São Paulo/SP",
+      "modalidade": "presencial",
+      "salario_brl": 5900,
+      "skills": [
+        "python",
+        "git",
+        "sql",
+        "apis rest"
+      ],
+      "descricao": "Posição para atuar com python, git, sql, apis rest em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+      "publicada_dias_atras": 4,
+      "simulada": true,
+      "score": 86,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: apis rest, git, python, sql",
+          "peso": 0.8
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: São Paulo/SP (presencial)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 5,900 (PJ) — acima do piso de R$ 3,500",
+          "peso": 0.8429
+        },
+        {
+          "texto": "Família alvo: devops",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-069",
+      "empresa": "Rota Livre Sistemas",
+      "titulo": "Desenvolvedor(a) Front-end Júnior",
+      "familia": "desenvolvimento",
+      "nivel": "junior",
+      "contrato": "pj",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": 6700,
+      "skills": [
+        "react",
+        "javascript",
+        "git"
+      ],
+      "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: react, javascript, git.",
+      "publicada_dias_atras": 14,
+      "simulada": true,
+      "score": 86,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: git, javascript, react",
+          "peso": 0.7
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 6,700 (PJ) — acima do piso de R$ 3,500",
+          "peso": 0.9571
+        },
+        {
+          "texto": "Família alvo: desenvolvimento",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-012",
+      "empresa": "Faro Analytics",
+      "titulo": "Analista de Sistemas Júnior",
+      "familia": "sistemas",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": 4100,
+      "skills": [
+        "sql",
+        "java",
+        "excel",
+        "git"
+      ],
+      "descricao": "Posição para atuar com sql, java, excel, git em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+      "publicada_dias_atras": 22,
+      "simulada": true,
+      "score": 86,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: excel, git, java, sql",
+          "peso": 0.8
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 4,100 (CLT) — acima do piso de R$ 2,500",
+          "peso": 0.82
+        },
+        {
+          "texto": "Família alvo: sistemas",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-023",
+      "empresa": "Brisa Mobile",
+      "titulo": "Desenvolvedor(a) Full Stack Júnior",
+      "familia": "desenvolvimento",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "São Paulo/SP",
+      "modalidade": "hibrido",
+      "salario_brl": null,
+      "skills": [
+        "python",
+        "react",
+        "javascript",
+        "sql",
+        "apis rest",
+        "git"
+      ],
+      "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, react, javascript, sql, apis rest, git.",
+      "publicada_dias_atras": 23,
+      "simulada": true,
+      "score": 86,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: apis rest, git, javascript, python, react, sql",
+          "peso": 1.0
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: São Paulo/SP (hibrido)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário não anunciado (neutro)",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: desenvolvimento",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-068",
+      "empresa": "Ponte Digital",
+      "titulo": "Desenvolvedor(a) Back-end Júnior",
+      "familia": "desenvolvimento",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": null,
+      "skills": [
+        "java",
+        "sql",
+        "apis rest",
+        "git"
+      ],
+      "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: java, sql, apis rest, git.",
+      "publicada_dias_atras": 7,
+      "simulada": true,
+      "score": 85,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: apis rest, git, java, sql",
+          "peso": 0.8
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário não anunciado (neutro)",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: desenvolvimento",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-014",
+      "empresa": "Sopro Seguros Tech",
+      "titulo": "Analista de QA Júnior",
+      "familia": "qa",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": 3200,
+      "skills": [
+        "testes automatizados",
+        "python",
+        "git",
+        "sql",
+        "kotlin"
+      ],
+      "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em testes automatizados, python, git, sql, kotlin e vontade de aprender com mentoria.",
+      "publicada_dias_atras": 12,
+      "simulada": true,
+      "score": 85,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: git, python, sql, testes automatizados",
+          "peso": 0.72
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 3,200 (CLT) — acima do piso de R$ 2,500",
+          "peso": 0.64
+        },
+        {
+          "texto": "Família alvo: qa",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-004",
+      "empresa": "NuvemPay",
+      "titulo": "Estágio em Desenvolvimento de Sistemas",
+      "familia": "desenvolvimento",
+      "nivel": "estagio",
+      "contrato": "estagio",
+      "local": "São Paulo/SP",
+      "modalidade": "presencial",
+      "salario_brl": null,
+      "skills": [
+        "python",
+        "javascript",
+        "sql",
+        "git"
+      ],
+      "descricao": "Posição para atuar com python, javascript, sql, git em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+      "publicada_dias_atras": 16,
+      "simulada": true,
+      "score": 85,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: git, javascript, python, sql",
+          "peso": 0.8
+        },
+        {
+          "texto": "Nível alvo (estagio)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: São Paulo/SP (presencial)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário não anunciado (neutro)",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: desenvolvimento",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-002",
+      "empresa": "Sinal Verde Tech",
+      "titulo": "Desenvolvedor(a) Back-end Júnior",
+      "familia": "desenvolvimento",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "São Paulo/SP",
+      "modalidade": "hibrido",
+      "salario_brl": null,
+      "skills": [
+        "java",
+        "sql",
+        "apis rest",
+        "git",
+        "kotlin"
+      ],
+      "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em java, sql, apis rest, git, kotlin e vontade de aprender com mentoria.",
+      "publicada_dias_atras": 21,
+      "simulada": true,
+      "score": 85,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: apis rest, git, java, sql",
+          "peso": 0.72
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: São Paulo/SP (hibrido)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário não anunciado (neutro)",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: desenvolvimento",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-016",
+      "empresa": "Cacto Software",
+      "titulo": "Analista DevOps Júnior",
+      "familia": "devops",
+      "nivel": "junior",
+      "contrato": "pj",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": null,
+      "skills": [
+        "python",
+        "git",
+        "sql",
+        "apis rest"
+      ],
+      "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, git, sql, apis rest.",
+      "publicada_dias_atras": 22,
+      "simulada": true,
+      "score": 85,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: apis rest, git, python, sql",
+          "peso": 0.8
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário não anunciado (neutro)",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: devops",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-057",
+      "empresa": "Mapa Vivo",
+      "titulo": "Analista de Implantação de Sistemas Júnior",
+      "familia": "sistemas",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": 3100,
+      "skills": [
+        "sql",
+        "excel",
+        "apis rest"
+      ],
+      "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em sql, excel, apis rest e disponibilidade para trabalho em equipe.",
+      "publicada_dias_atras": 28,
+      "simulada": true,
+      "score": 85,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: apis rest, excel, sql",
+          "peso": 0.7
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 3,100 (CLT) — acima do piso de R$ 2,500",
+          "peso": 0.62
+        },
+        {
+          "texto": "Família alvo: sistemas",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-058",
+      "empresa": "Lume Health",
+      "titulo": "Analista de QA Júnior",
+      "familia": "qa",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "São Paulo/SP",
+      "modalidade": "presencial",
+      "salario_brl": null,
+      "skills": [
+        "testes automatizados",
+        "python",
+        "git"
+      ],
+      "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em testes automatizados, python, git e vontade de aprender com mentoria.",
+      "publicada_dias_atras": 12,
+      "simulada": true,
+      "score": 84,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: git, python, testes automatizados",
+          "peso": 0.7
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: São Paulo/SP (presencial)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário não anunciado (neutro)",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: qa",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-059",
+      "empresa": "DataForge",
+      "titulo": "Estágio em Qualidade de Software",
+      "familia": "qa",
+      "nivel": "estagio",
+      "contrato": "estagio",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": 2600,
+      "skills": [
+        "testes automatizados",
+        "javascript",
+        "git",
+        "swift"
+      ],
+      "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: testes automatizados, javascript, git, swift.",
+      "publicada_dias_atras": 13,
+      "simulada": true,
+      "score": 84,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: git, javascript, testes automatizados",
+          "peso": 0.6
+        },
+        {
+          "texto": "Nível alvo (estagio)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 2,600 (ESTAGIO) — acima do piso de R$ 2,500",
+          "peso": 0.52
+        },
+        {
+          "texto": "Família alvo: qa",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-049",
+      "empresa": "Vetor Digital",
+      "titulo": "Estágio em Desenvolvimento Web",
+      "familia": "desenvolvimento",
+      "nivel": "estagio",
+      "contrato": "estagio",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": null,
+      "skills": [
+        "react",
+        "javascript",
+        "git"
+      ],
+      "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em react, javascript, git e vontade de aprender com mentoria.",
+      "publicada_dias_atras": 21,
+      "simulada": true,
+      "score": 84,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: git, javascript, react",
+          "peso": 0.7
+        },
+        {
+          "texto": "Nível alvo (estagio)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário não anunciado (neutro)",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: desenvolvimento",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-013",
+      "empresa": "EcoLog Tech",
+      "titulo": "Analista de Implantação de Sistemas Júnior",
+      "familia": "sistemas",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "São Paulo/SP",
+      "modalidade": "presencial",
+      "salario_brl": null,
+      "skills": [
+        "sql",
+        "excel",
+        "apis rest"
+      ],
+      "descricao": "Posição para atuar com sql, excel, apis rest em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+      "publicada_dias_atras": 24,
+      "simulada": true,
+      "score": 84,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: apis rest, excel, sql",
+          "peso": 0.7
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: São Paulo/SP (presencial)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário não anunciado (neutro)",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: sistemas",
+          "peso": 1.0
+        }
+      ]
+    },
+    {
+      "id": "vaga-035",
+      "empresa": "DataForge",
+      "titulo": "Analista de Implantação de Sistemas Júnior",
+      "familia": "sistemas",
+      "nivel": "junior",
+      "contrato": "clt",
+      "local": "Remoto",
+      "modalidade": "remoto",
+      "salario_brl": 2500,
+      "skills": [
+        "sql",
+        "excel",
+        "apis rest",
+        "swift"
+      ],
+      "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: sql, excel, apis rest, swift.",
+      "publicada_dias_atras": 28,
+      "simulada": true,
+      "score": 84,
+      "fatores": [
+        {
+          "texto": "Skills que casam com o perfil: apis rest, excel, sql",
+          "peso": 0.6
+        },
+        {
+          "texto": "Nível alvo (junior)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Local compatível: Remoto (remoto)",
+          "peso": 1.0
+        },
+        {
+          "texto": "Salário R$ 2,500 (CLT) — acima do piso de R$ 2,500",
+          "peso": 0.5
+        },
+        {
+          "texto": "Família alvo: sistemas",
+          "peso": 1.0
+        }
+      ]
+    }
+  ],
+  "candidaturas": [
+    {
+      "vaga_id": "vaga-009",
+      "empresa": "Mapa Vivo",
+      "titulo": "Analista de Dados Júnior",
+      "score": 88,
+      "estado": "aguardando",
+      "estado_rotulo": "Aguardando retorno",
+      "historico": [
+        {
+          "estado": "preparando",
+          "rotulo": "Agente preparando candidatura"
+        },
+        {
+          "estado": "enviada",
+          "rotulo": "Candidatura enviada"
+        },
+        {
+          "estado": "em_triagem",
+          "rotulo": "Em triagem"
+        },
+        {
+          "estado": "aguardando",
+          "rotulo": "Aguardando retorno"
+        }
+      ],
+      "simulada": true
+    },
+    {
+      "vaga_id": "vaga-053",
+      "empresa": "Nexo Cloud",
+      "titulo": "Analista de Dados Júnior",
+      "score": 88,
+      "estado": "aguardando",
+      "estado_rotulo": "Aguardando retorno",
+      "historico": [
+        {
+          "estado": "preparando",
+          "rotulo": "Agente preparando candidatura"
+        },
+        {
+          "estado": "enviada",
+          "rotulo": "Candidatura enviada"
+        },
+        {
+          "estado": "em_triagem",
+          "rotulo": "Em triagem"
+        },
+        {
+          "estado": "aguardando",
+          "rotulo": "Aguardando retorno"
+        }
+      ],
+      "simulada": true
+    },
+    {
+      "vaga_id": "vaga-031",
+      "empresa": "Onda Bank Digital",
+      "titulo": "Analista de Dados Júnior",
+      "score": 88,
+      "estado": "aguardando",
+      "estado_rotulo": "Aguardando retorno",
+      "historico": [
+        {
+          "estado": "preparando",
+          "rotulo": "Agente preparando candidatura"
+        },
+        {
+          "estado": "enviada",
+          "rotulo": "Candidatura enviada"
+        },
+        {
+          "estado": "em_triagem",
+          "rotulo": "Em triagem"
+        },
+        {
+          "estado": "aguardando",
+          "rotulo": "Aguardando retorno"
+        }
+      ],
+      "simulada": true
+    },
+    {
+      "vaga_id": "vaga-028",
+      "empresa": "NuvemPay",
+      "titulo": "Analista de IA Júnior",
+      "score": 88,
+      "estado": "entrevista",
+      "estado_rotulo": "Entrevista agendada",
+      "historico": [
+        {
+          "estado": "preparando",
+          "rotulo": "Agente preparando candidatura"
+        },
+        {
+          "estado": "enviada",
+          "rotulo": "Candidatura enviada"
+        },
+        {
+          "estado": "em_triagem",
+          "rotulo": "Em triagem"
+        },
+        {
+          "estado": "entrevista",
+          "rotulo": "Entrevista agendada"
+        }
+      ],
+      "simulada": true
+    },
+    {
+      "vaga_id": "vaga-010",
+      "empresa": "Lume Health",
+      "titulo": "Analista de BI Júnior",
+      "score": 88,
+      "estado": "recusada",
+      "estado_rotulo": "Processo encerrado",
+      "historico": [
+        {
+          "estado": "preparando",
+          "rotulo": "Agente preparando candidatura"
+        },
+        {
+          "estado": "enviada",
+          "rotulo": "Candidatura enviada"
+        },
+        {
+          "estado": "em_triagem",
+          "rotulo": "Em triagem"
+        },
+        {
+          "estado": "recusada",
+          "rotulo": "Processo encerrado"
+        }
+      ],
+      "simulada": true
+    },
+    {
+      "vaga_id": "vaga-050",
+      "empresa": "Sinal Verde Tech",
+      "titulo": "Analista de IA Júnior",
+      "score": 88,
+      "estado": "teste",
+      "estado_rotulo": "Teste técnico liberado — sua vez",
+      "historico": [
+        {
+          "estado": "preparando",
+          "rotulo": "Agente preparando candidatura"
+        },
+        {
+          "estado": "enviada",
+          "rotulo": "Candidatura enviada"
+        },
+        {
+          "estado": "em_triagem",
+          "rotulo": "Em triagem"
+        },
+        {
+          "estado": "teste",
+          "rotulo": "Teste técnico liberado — sua vez"
+        }
+      ],
+      "simulada": true
+    }
+  ],
+  "modelo": {
+    "features": [
+      "skill_match",
+      "level_target",
+      "location_ok",
+      "salary_ok",
+      "family_fit",
+      "negative_signals",
+      "has_salary_info",
+      "data_or_ai_focus"
+    ],
+    "weights": [
+      0.5431099460626618,
+      0.20077341735590673,
+      0.006151975528773333,
+      0.14647257759253896,
+      0.855316258961696,
+      -0.5445320459464135,
+      0.0473867176026986,
+      0.17348703876532817
+    ],
+    "bias": 0.17790730897681029,
+    "metricas_teste": {
+      "tp": 122,
+      "fp": 28,
+      "tn": 0,
+      "fn": 0,
+      "precision": 0.8133,
+      "recall": 1.0,
+      "f1": 0.8971,
+      "accuracy": 0.8133,
+      "auc": 0.8201,
+      "n": 150,
+      "positives": 122
+    }
+  }
+}

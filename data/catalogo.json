@@ -1,0 +1,1423 @@
+[
+  {
+    "id": "vaga-001",
+    "empresa": "Vetor Digital",
+    "titulo": "Desenvolvedor(a) Full Stack Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": null,
+    "skills": [
+      "python",
+      "react",
+      "javascript",
+      "sql",
+      "apis rest",
+      "git"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, react, javascript, sql, apis rest, git.",
+    "publicada_dias_atras": 7,
+    "simulada": true
+  },
+  {
+    "id": "vaga-002",
+    "empresa": "Sinal Verde Tech",
+    "titulo": "Desenvolvedor(a) Back-end Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "hibrido",
+    "salario_brl": null,
+    "skills": [
+      "java",
+      "sql",
+      "apis rest",
+      "git",
+      "kotlin"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em java, sql, apis rest, git, kotlin e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 21,
+    "simulada": true
+  },
+  {
+    "id": "vaga-003",
+    "empresa": "Turbo Frete Tech",
+    "titulo": "Desenvolvedor(a) Front-end Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "pj",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": 3000,
+    "skills": [
+      "react",
+      "javascript",
+      "git"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em react, javascript, git e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 1,
+    "simulada": true
+  },
+  {
+    "id": "vaga-004",
+    "empresa": "NuvemPay",
+    "titulo": "Estágio em Desenvolvimento de Sistemas",
+    "familia": "desenvolvimento",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "São Paulo/SP",
+    "modalidade": "presencial",
+    "salario_brl": null,
+    "skills": [
+      "python",
+      "javascript",
+      "sql",
+      "git"
+    ],
+    "descricao": "Posição para atuar com python, javascript, sql, git em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 16,
+    "simulada": true
+  },
+  {
+    "id": "vaga-005",
+    "empresa": "Nexo Cloud",
+    "titulo": "Estágio em Desenvolvimento Web",
+    "familia": "desenvolvimento",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": null,
+    "skills": [
+      "react",
+      "javascript",
+      "git",
+      "swift"
+    ],
+    "descricao": "Posição para atuar com react, javascript, git, swift em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 22,
+    "simulada": true
+  },
+  {
+    "id": "vaga-006",
+    "empresa": "Farol Dados",
+    "titulo": "Analista de IA Júnior",
+    "familia": "ia",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": 4400,
+    "skills": [
+      "python",
+      "machine learning",
+      "dados",
+      "sql"
+    ],
+    "descricao": "Posição para atuar com python, machine learning, dados, sql em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 14,
+    "simulada": true
+  },
+  {
+    "id": "vaga-007",
+    "empresa": "Onda Bank Digital",
+    "titulo": "Estágio em Inteligência Artificial",
+    "familia": "ia",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 1200,
+    "skills": [
+      "python",
+      "machine learning",
+      "dados"
+    ],
+    "descricao": "Posição para atuar com python, machine learning, dados em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 22,
+    "simulada": true
+  },
+  {
+    "id": "vaga-008",
+    "empresa": "Prisma Tech",
+    "titulo": "Desenvolvedor(a) de Agentes de IA Júnior",
+    "familia": "ia",
+    "nivel": "junior",
+    "contrato": "pj",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 3400,
+    "skills": [
+      "python",
+      "apis rest",
+      "inteligencia artificial",
+      "git"
+    ],
+    "descricao": "Posição para atuar com python, apis rest, inteligencia artificial, git em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 24,
+    "simulada": true
+  },
+  {
+    "id": "vaga-009",
+    "empresa": "Mapa Vivo",
+    "titulo": "Analista de Dados Júnior",
+    "familia": "dados",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": null,
+    "skills": [
+      "sql",
+      "python",
+      "power bi",
+      "excel",
+      "dados"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em sql, python, power bi, excel, dados e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 3,
+    "simulada": true
+  },
+  {
+    "id": "vaga-010",
+    "empresa": "Lume Health",
+    "titulo": "Analista de BI Júnior",
+    "familia": "dados",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 3400,
+    "skills": [
+      "sql",
+      "power bi",
+      "excel",
+      "dados"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em sql, power bi, excel, dados e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 23,
+    "simulada": true
+  },
+  {
+    "id": "vaga-011",
+    "empresa": "DataForge",
+    "titulo": "Estágio em Dados e BI",
+    "familia": "dados",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 2400,
+    "skills": [
+      "sql",
+      "excel",
+      "power bi",
+      "dados",
+      "swift"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em sql, excel, power bi, dados, swift e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 17,
+    "simulada": true
+  },
+  {
+    "id": "vaga-012",
+    "empresa": "Faro Analytics",
+    "titulo": "Analista de Sistemas Júnior",
+    "familia": "sistemas",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 4100,
+    "skills": [
+      "sql",
+      "java",
+      "excel",
+      "git"
+    ],
+    "descricao": "Posição para atuar com sql, java, excel, git em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 22,
+    "simulada": true
+  },
+  {
+    "id": "vaga-013",
+    "empresa": "EcoLog Tech",
+    "titulo": "Analista de Implantação de Sistemas Júnior",
+    "familia": "sistemas",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "presencial",
+    "salario_brl": null,
+    "skills": [
+      "sql",
+      "excel",
+      "apis rest"
+    ],
+    "descricao": "Posição para atuar com sql, excel, apis rest em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 24,
+    "simulada": true
+  },
+  {
+    "id": "vaga-014",
+    "empresa": "Sopro Seguros Tech",
+    "titulo": "Analista de QA Júnior",
+    "familia": "qa",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 3200,
+    "skills": [
+      "testes automatizados",
+      "python",
+      "git",
+      "sql",
+      "kotlin"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em testes automatizados, python, git, sql, kotlin e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 12,
+    "simulada": true
+  },
+  {
+    "id": "vaga-015",
+    "empresa": "Kubo Sistemas",
+    "titulo": "Estágio em Qualidade de Software",
+    "familia": "qa",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 2300,
+    "skills": [
+      "testes automatizados",
+      "javascript",
+      "git"
+    ],
+    "descricao": "Posição para atuar com testes automatizados, javascript, git em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 11,
+    "simulada": true
+  },
+  {
+    "id": "vaga-016",
+    "empresa": "Cacto Software",
+    "titulo": "Analista DevOps Júnior",
+    "familia": "devops",
+    "nivel": "junior",
+    "contrato": "pj",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": null,
+    "skills": [
+      "python",
+      "git",
+      "sql",
+      "apis rest"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, git, sql, apis rest.",
+    "publicada_dias_atras": 22,
+    "simulada": true
+  },
+  {
+    "id": "vaga-017",
+    "empresa": "Casa Codigo Labs",
+    "titulo": "Analista de Suporte Técnico Júnior",
+    "familia": "suporte",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": 2800,
+    "skills": [
+      "excel",
+      "sql",
+      "swift"
+    ],
+    "descricao": "Posição para atuar com excel, sql, swift em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 5,
+    "simulada": true
+  },
+  {
+    "id": "vaga-018",
+    "empresa": "Orbita Labs",
+    "titulo": "Analista de Help Desk Júnior",
+    "familia": "suporte",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 5300,
+    "skills": [
+      "excel"
+    ],
+    "descricao": "Posição para atuar com excel em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 21,
+    "simulada": true
+  },
+  {
+    "id": "vaga-019",
+    "empresa": "Tijolo Digital",
+    "titulo": "Desenvolvedor(a) Full Stack Pleno",
+    "familia": "desenvolvimento",
+    "nivel": "pleno",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 2100,
+    "skills": [
+      "python",
+      "react",
+      "sql",
+      "apis rest"
+    ],
+    "descricao": "Posição para atuar com python, react, sql, apis rest em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 26,
+    "simulada": true
+  },
+  {
+    "id": "vaga-020",
+    "empresa": "Ponte Digital",
+    "titulo": "Cientista de Dados Sênior",
+    "familia": "dados",
+    "nivel": "senior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "presencial",
+    "salario_brl": 4300,
+    "skills": [
+      "python",
+      "machine learning",
+      "sql",
+      "dados",
+      "kotlin"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, machine learning, sql, dados, kotlin.",
+    "publicada_dias_atras": 2,
+    "simulada": true
+  },
+  {
+    "id": "vaga-021",
+    "empresa": "Rota Livre Sistemas",
+    "titulo": "Executivo(a) de Vendas Tech Júnior",
+    "familia": "comercial",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 5400,
+    "skills": [
+      "excel"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: excel.",
+    "publicada_dias_atras": 6,
+    "simulada": true
+  },
+  {
+    "id": "vaga-022",
+    "empresa": "Alvorada Soft",
+    "titulo": "Desenvolvedor(a) Mobile Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": 4700,
+    "skills": [
+      "javascript",
+      "react",
+      "git"
+    ],
+    "descricao": "Posição para atuar com javascript, react, git em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 8,
+    "simulada": true
+  },
+  {
+    "id": "vaga-023",
+    "empresa": "Brisa Mobile",
+    "titulo": "Desenvolvedor(a) Full Stack Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "hibrido",
+    "salario_brl": null,
+    "skills": [
+      "python",
+      "react",
+      "javascript",
+      "sql",
+      "apis rest",
+      "git"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, react, javascript, sql, apis rest, git.",
+    "publicada_dias_atras": 23,
+    "simulada": true
+  },
+  {
+    "id": "vaga-024",
+    "empresa": "Viva Agro Tech",
+    "titulo": "Desenvolvedor(a) Back-end Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 5500,
+    "skills": [
+      "java",
+      "sql",
+      "apis rest",
+      "git"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em java, sql, apis rest, git e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 11,
+    "simulada": true
+  },
+  {
+    "id": "vaga-025",
+    "empresa": "Vetor Digital",
+    "titulo": "Desenvolvedor(a) Front-end Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "pj",
+    "local": "São Paulo/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 3300,
+    "skills": [
+      "react",
+      "javascript",
+      "git"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em react, javascript, git e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 2,
+    "simulada": true
+  },
+  {
+    "id": "vaga-026",
+    "empresa": "Sinal Verde Tech",
+    "titulo": "Estágio em Desenvolvimento de Sistemas",
+    "familia": "desenvolvimento",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Belo Horizonte/MG",
+    "modalidade": "presencial",
+    "salario_brl": null,
+    "skills": [
+      "python",
+      "javascript",
+      "sql",
+      "git",
+      "kotlin"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em python, javascript, sql, git, kotlin e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 4,
+    "simulada": true
+  },
+  {
+    "id": "vaga-027",
+    "empresa": "Turbo Frete Tech",
+    "titulo": "Estágio em Desenvolvimento Web",
+    "familia": "desenvolvimento",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": null,
+    "skills": [
+      "react",
+      "javascript",
+      "git"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em react, javascript, git e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 19,
+    "simulada": true
+  },
+  {
+    "id": "vaga-028",
+    "empresa": "NuvemPay",
+    "titulo": "Analista de IA Júnior",
+    "familia": "ia",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "presencial",
+    "salario_brl": 4700,
+    "skills": [
+      "python",
+      "machine learning",
+      "dados"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, machine learning, dados.",
+    "publicada_dias_atras": 17,
+    "simulada": true
+  },
+  {
+    "id": "vaga-029",
+    "empresa": "Nexo Cloud",
+    "titulo": "Estágio em Inteligência Artificial",
+    "familia": "ia",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Belo Horizonte/MG",
+    "modalidade": "presencial",
+    "salario_brl": 1500,
+    "skills": [
+      "python",
+      "machine learning",
+      "dados",
+      "swift"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, machine learning, dados, swift.",
+    "publicada_dias_atras": 24,
+    "simulada": true
+  },
+  {
+    "id": "vaga-030",
+    "empresa": "Farol Dados",
+    "titulo": "Desenvolvedor(a) de Agentes de IA Júnior",
+    "familia": "ia",
+    "nivel": "junior",
+    "contrato": "pj",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": 4300,
+    "skills": [
+      "python",
+      "apis rest",
+      "inteligencia artificial",
+      "git"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em python, apis rest, inteligencia artificial, git e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 5,
+    "simulada": true
+  },
+  {
+    "id": "vaga-031",
+    "empresa": "Onda Bank Digital",
+    "titulo": "Analista de Dados Júnior",
+    "familia": "dados",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": null,
+    "skills": [
+      "sql",
+      "python",
+      "power bi",
+      "excel",
+      "dados"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: sql, python, power bi, excel, dados.",
+    "publicada_dias_atras": 16,
+    "simulada": true
+  },
+  {
+    "id": "vaga-032",
+    "empresa": "Prisma Tech",
+    "titulo": "Analista de BI Júnior",
+    "familia": "dados",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Belo Horizonte/MG",
+    "modalidade": "presencial",
+    "salario_brl": null,
+    "skills": [
+      "sql",
+      "power bi",
+      "excel",
+      "dados",
+      "kotlin"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em sql, power bi, excel, dados, kotlin e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 27,
+    "simulada": true
+  },
+  {
+    "id": "vaga-033",
+    "empresa": "Mapa Vivo",
+    "titulo": "Estágio em Dados e BI",
+    "familia": "dados",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": 3200,
+    "skills": [
+      "sql",
+      "excel",
+      "power bi"
+    ],
+    "descricao": "Posição para atuar com sql, excel, power bi em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 4,
+    "simulada": true
+  },
+  {
+    "id": "vaga-034",
+    "empresa": "Lume Health",
+    "titulo": "Analista de Sistemas Júnior",
+    "familia": "sistemas",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 5200,
+    "skills": [
+      "sql",
+      "java",
+      "excel",
+      "git"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em sql, java, excel, git e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 19,
+    "simulada": true
+  },
+  {
+    "id": "vaga-035",
+    "empresa": "DataForge",
+    "titulo": "Analista de Implantação de Sistemas Júnior",
+    "familia": "sistemas",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 2500,
+    "skills": [
+      "sql",
+      "excel",
+      "apis rest",
+      "swift"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: sql, excel, apis rest, swift.",
+    "publicada_dias_atras": 28,
+    "simulada": true
+  },
+  {
+    "id": "vaga-036",
+    "empresa": "Faro Analytics",
+    "titulo": "Analista de QA Júnior",
+    "familia": "qa",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Belo Horizonte/MG",
+    "modalidade": "presencial",
+    "salario_brl": 3300,
+    "skills": [
+      "testes automatizados",
+      "python",
+      "git",
+      "sql"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em testes automatizados, python, git, sql e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 7,
+    "simulada": true
+  },
+  {
+    "id": "vaga-037",
+    "empresa": "EcoLog Tech",
+    "titulo": "Estágio em Qualidade de Software",
+    "familia": "qa",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 1400,
+    "skills": [
+      "testes automatizados",
+      "javascript",
+      "git"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em testes automatizados, javascript, git e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 26,
+    "simulada": true
+  },
+  {
+    "id": "vaga-038",
+    "empresa": "Sopro Seguros Tech",
+    "titulo": "Analista DevOps Júnior",
+    "familia": "devops",
+    "nivel": "junior",
+    "contrato": "pj",
+    "local": "São Paulo/SP",
+    "modalidade": "presencial",
+    "salario_brl": 5900,
+    "skills": [
+      "python",
+      "git",
+      "sql",
+      "apis rest"
+    ],
+    "descricao": "Posição para atuar com python, git, sql, apis rest em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 4,
+    "simulada": true
+  },
+  {
+    "id": "vaga-039",
+    "empresa": "Kubo Sistemas",
+    "titulo": "Analista de Suporte Técnico Júnior",
+    "familia": "suporte",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": 5300,
+    "skills": [
+      "excel",
+      "sql"
+    ],
+    "descricao": "Posição para atuar com excel, sql em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 8,
+    "simulada": true
+  },
+  {
+    "id": "vaga-040",
+    "empresa": "Cacto Software",
+    "titulo": "Analista de Help Desk Júnior",
+    "familia": "suporte",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 4500,
+    "skills": [
+      "excel"
+    ],
+    "descricao": "Posição para atuar com excel em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 29,
+    "simulada": true
+  },
+  {
+    "id": "vaga-041",
+    "empresa": "Casa Codigo Labs",
+    "titulo": "Desenvolvedor(a) Full Stack Pleno",
+    "familia": "desenvolvimento",
+    "nivel": "pleno",
+    "contrato": "clt",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 3000,
+    "skills": [
+      "python",
+      "react",
+      "sql",
+      "apis rest",
+      "swift"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, react, sql, apis rest, swift.",
+    "publicada_dias_atras": 12,
+    "simulada": true
+  },
+  {
+    "id": "vaga-042",
+    "empresa": "Orbita Labs",
+    "titulo": "Cientista de Dados Sênior",
+    "familia": "dados",
+    "nivel": "senior",
+    "contrato": "clt",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": 4600,
+    "skills": [
+      "python",
+      "machine learning",
+      "sql",
+      "dados"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em python, machine learning, sql, dados e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 3,
+    "simulada": true
+  },
+  {
+    "id": "vaga-043",
+    "empresa": "Tijolo Digital",
+    "titulo": "Executivo(a) de Vendas Tech Júnior",
+    "familia": "comercial",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "hibrido",
+    "salario_brl": null,
+    "skills": [
+      "excel"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: excel.",
+    "publicada_dias_atras": 0,
+    "simulada": true
+  },
+  {
+    "id": "vaga-044",
+    "empresa": "Ponte Digital",
+    "titulo": "Desenvolvedor(a) Mobile Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 5500,
+    "skills": [
+      "javascript",
+      "react",
+      "git",
+      "kotlin"
+    ],
+    "descricao": "Posição para atuar com javascript, react, git, kotlin em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 0,
+    "simulada": true
+  },
+  {
+    "id": "vaga-045",
+    "empresa": "Rota Livre Sistemas",
+    "titulo": "Desenvolvedor(a) Full Stack Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "presencial",
+    "salario_brl": 2100,
+    "skills": [
+      "python",
+      "react",
+      "javascript",
+      "sql",
+      "apis rest",
+      "git"
+    ],
+    "descricao": "Posição para atuar com python, react, javascript, sql, apis rest, git em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 2,
+    "simulada": true
+  },
+  {
+    "id": "vaga-046",
+    "empresa": "Alvorada Soft",
+    "titulo": "Desenvolvedor(a) Back-end Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "presencial",
+    "salario_brl": 2200,
+    "skills": [
+      "java",
+      "sql",
+      "apis rest",
+      "git"
+    ],
+    "descricao": "Posição para atuar com java, sql, apis rest, git em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 8,
+    "simulada": true
+  },
+  {
+    "id": "vaga-047",
+    "empresa": "Brisa Mobile",
+    "titulo": "Desenvolvedor(a) Front-end Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "pj",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": 5900,
+    "skills": [
+      "react",
+      "javascript",
+      "git",
+      "swift"
+    ],
+    "descricao": "Posição para atuar com react, javascript, git, swift em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 23,
+    "simulada": true
+  },
+  {
+    "id": "vaga-048",
+    "empresa": "Viva Agro Tech",
+    "titulo": "Estágio em Desenvolvimento de Sistemas",
+    "familia": "desenvolvimento",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 1900,
+    "skills": [
+      "python",
+      "javascript",
+      "sql"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em python, javascript, sql e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 25,
+    "simulada": true
+  },
+  {
+    "id": "vaga-049",
+    "empresa": "Vetor Digital",
+    "titulo": "Estágio em Desenvolvimento Web",
+    "familia": "desenvolvimento",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": null,
+    "skills": [
+      "react",
+      "javascript",
+      "git"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em react, javascript, git e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 21,
+    "simulada": true
+  },
+  {
+    "id": "vaga-050",
+    "empresa": "Sinal Verde Tech",
+    "titulo": "Analista de IA Júnior",
+    "familia": "ia",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 4400,
+    "skills": [
+      "python",
+      "machine learning",
+      "dados",
+      "sql",
+      "kotlin"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em python, machine learning, dados, sql, kotlin e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 27,
+    "simulada": true
+  },
+  {
+    "id": "vaga-051",
+    "empresa": "Turbo Frete Tech",
+    "titulo": "Estágio em Inteligência Artificial",
+    "familia": "ia",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": null,
+    "skills": [
+      "python",
+      "machine learning",
+      "dados"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em python, machine learning, dados e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 1,
+    "simulada": true
+  },
+  {
+    "id": "vaga-052",
+    "empresa": "NuvemPay",
+    "titulo": "Desenvolvedor(a) de Agentes de IA Júnior",
+    "familia": "ia",
+    "nivel": "junior",
+    "contrato": "pj",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 3100,
+    "skills": [
+      "python",
+      "apis rest",
+      "inteligencia artificial",
+      "git"
+    ],
+    "descricao": "Posição para atuar com python, apis rest, inteligencia artificial, git em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 6,
+    "simulada": true
+  },
+  {
+    "id": "vaga-053",
+    "empresa": "Nexo Cloud",
+    "titulo": "Analista de Dados Júnior",
+    "familia": "dados",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 2600,
+    "skills": [
+      "sql",
+      "python",
+      "power bi",
+      "excel",
+      "dados"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em sql, python, power bi, excel, dados e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 5,
+    "simulada": true
+  },
+  {
+    "id": "vaga-054",
+    "empresa": "Farol Dados",
+    "titulo": "Analista de BI Júnior",
+    "familia": "dados",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 2200,
+    "skills": [
+      "sql",
+      "power bi",
+      "excel",
+      "dados"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em sql, power bi, excel, dados e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 25,
+    "simulada": true
+  },
+  {
+    "id": "vaga-055",
+    "empresa": "Onda Bank Digital",
+    "titulo": "Estágio em Dados e BI",
+    "familia": "dados",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Belo Horizonte/MG",
+    "modalidade": "presencial",
+    "salario_brl": 1500,
+    "skills": [
+      "sql",
+      "excel",
+      "power bi",
+      "dados"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em sql, excel, power bi, dados e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 20,
+    "simulada": true
+  },
+  {
+    "id": "vaga-056",
+    "empresa": "Prisma Tech",
+    "titulo": "Analista de Sistemas Júnior",
+    "familia": "sistemas",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 2300,
+    "skills": [
+      "sql",
+      "java",
+      "excel",
+      "git",
+      "kotlin"
+    ],
+    "descricao": "Posição para atuar com sql, java, excel, git, kotlin em projetos de clientes de médio porte. Valorizamos comunicação clara, organização e interesse por boas práticas de engenharia.",
+    "publicada_dias_atras": 5,
+    "simulada": true
+  },
+  {
+    "id": "vaga-057",
+    "empresa": "Mapa Vivo",
+    "titulo": "Analista de Implantação de Sistemas Júnior",
+    "familia": "sistemas",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 3100,
+    "skills": [
+      "sql",
+      "excel",
+      "apis rest"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em sql, excel, apis rest e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 28,
+    "simulada": true
+  },
+  {
+    "id": "vaga-058",
+    "empresa": "Lume Health",
+    "titulo": "Analista de QA Júnior",
+    "familia": "qa",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "presencial",
+    "salario_brl": null,
+    "skills": [
+      "testes automatizados",
+      "python",
+      "git"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em testes automatizados, python, git e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 12,
+    "simulada": true
+  },
+  {
+    "id": "vaga-059",
+    "empresa": "DataForge",
+    "titulo": "Estágio em Qualidade de Software",
+    "familia": "qa",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 2600,
+    "skills": [
+      "testes automatizados",
+      "javascript",
+      "git",
+      "swift"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: testes automatizados, javascript, git, swift.",
+    "publicada_dias_atras": 13,
+    "simulada": true
+  },
+  {
+    "id": "vaga-060",
+    "empresa": "Faro Analytics",
+    "titulo": "Analista DevOps Júnior",
+    "familia": "devops",
+    "nivel": "junior",
+    "contrato": "pj",
+    "local": "Rio de Janeiro/RJ",
+    "modalidade": "presencial",
+    "salario_brl": 6000,
+    "skills": [
+      "python",
+      "git",
+      "sql",
+      "apis rest"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em python, git, sql, apis rest e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 4,
+    "simulada": true
+  },
+  {
+    "id": "vaga-061",
+    "empresa": "EcoLog Tech",
+    "titulo": "Analista de Suporte Técnico Júnior",
+    "familia": "suporte",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 2100,
+    "skills": [
+      "excel",
+      "sql"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em excel, sql e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 23,
+    "simulada": true
+  },
+  {
+    "id": "vaga-062",
+    "empresa": "Sopro Seguros Tech",
+    "titulo": "Analista de Help Desk Júnior",
+    "familia": "suporte",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": null,
+    "skills": [
+      "excel",
+      "kotlin"
+    ],
+    "descricao": "Oportunidade para crescer tecnicamente com acompanhamento de pessoas sêniores. Requisitos: conhecimento em excel, kotlin e disponibilidade para trabalho em equipe.",
+    "publicada_dias_atras": 16,
+    "simulada": true
+  },
+  {
+    "id": "vaga-063",
+    "empresa": "Kubo Sistemas",
+    "titulo": "Desenvolvedor(a) Full Stack Pleno",
+    "familia": "desenvolvimento",
+    "nivel": "pleno",
+    "contrato": "clt",
+    "local": "Belo Horizonte/MG",
+    "modalidade": "presencial",
+    "salario_brl": 2100,
+    "skills": [
+      "python",
+      "react",
+      "sql"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em python, react, sql e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 27,
+    "simulada": true
+  },
+  {
+    "id": "vaga-064",
+    "empresa": "Cacto Software",
+    "titulo": "Cientista de Dados Sênior",
+    "familia": "dados",
+    "nivel": "senior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "hibrido",
+    "salario_brl": null,
+    "skills": [
+      "python",
+      "machine learning",
+      "sql",
+      "dados"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em python, machine learning, sql, dados e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 21,
+    "simulada": true
+  },
+  {
+    "id": "vaga-065",
+    "empresa": "Casa Codigo Labs",
+    "titulo": "Executivo(a) de Vendas Tech Júnior",
+    "familia": "comercial",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Belo Horizonte/MG",
+    "modalidade": "presencial",
+    "salario_brl": null,
+    "skills": [
+      "excel",
+      "swift"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em excel, swift e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 28,
+    "simulada": true
+  },
+  {
+    "id": "vaga-066",
+    "empresa": "Orbita Labs",
+    "titulo": "Desenvolvedor(a) Mobile Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": null,
+    "skills": [
+      "javascript",
+      "react",
+      "git"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em javascript, react, git e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 19,
+    "simulada": true
+  },
+  {
+    "id": "vaga-067",
+    "empresa": "Tijolo Digital",
+    "titulo": "Desenvolvedor(a) Full Stack Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "presencial",
+    "salario_brl": 5500,
+    "skills": [
+      "python",
+      "react",
+      "javascript",
+      "sql",
+      "apis rest",
+      "git"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, react, javascript, sql, apis rest, git.",
+    "publicada_dias_atras": 29,
+    "simulada": true
+  },
+  {
+    "id": "vaga-068",
+    "empresa": "Ponte Digital",
+    "titulo": "Desenvolvedor(a) Back-end Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": null,
+    "skills": [
+      "java",
+      "sql",
+      "apis rest",
+      "git"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: java, sql, apis rest, git.",
+    "publicada_dias_atras": 7,
+    "simulada": true
+  },
+  {
+    "id": "vaga-069",
+    "empresa": "Rota Livre Sistemas",
+    "titulo": "Desenvolvedor(a) Front-end Júnior",
+    "familia": "desenvolvimento",
+    "nivel": "junior",
+    "contrato": "pj",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 6700,
+    "skills": [
+      "react",
+      "javascript",
+      "git"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: react, javascript, git.",
+    "publicada_dias_atras": 14,
+    "simulada": true
+  },
+  {
+    "id": "vaga-070",
+    "empresa": "Alvorada Soft",
+    "titulo": "Estágio em Desenvolvimento de Sistemas",
+    "familia": "desenvolvimento",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Remoto",
+    "modalidade": "remoto",
+    "salario_brl": 1400,
+    "skills": [
+      "python",
+      "javascript",
+      "sql",
+      "git"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em python, javascript, sql, git e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 14,
+    "simulada": true
+  },
+  {
+    "id": "vaga-071",
+    "empresa": "Brisa Mobile",
+    "titulo": "Estágio em Desenvolvimento Web",
+    "familia": "desenvolvimento",
+    "nivel": "estagio",
+    "contrato": "estagio",
+    "local": "Campinas/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 1500,
+    "skills": [
+      "react",
+      "javascript",
+      "git",
+      "swift"
+    ],
+    "descricao": "Você vai atuar no time de produto, participando de rituais ágeis, revisões de código e entregas contínuas. Buscamos alguém com base em react, javascript, git, swift e vontade de aprender com mentoria.",
+    "publicada_dias_atras": 17,
+    "simulada": true
+  },
+  {
+    "id": "vaga-072",
+    "empresa": "Viva Agro Tech",
+    "titulo": "Analista de IA Júnior",
+    "familia": "ia",
+    "nivel": "junior",
+    "contrato": "clt",
+    "local": "São Paulo/SP",
+    "modalidade": "hibrido",
+    "salario_brl": 2600,
+    "skills": [
+      "python",
+      "machine learning",
+      "dados",
+      "sql"
+    ],
+    "descricao": "Time enxuto e colaborativo. No dia a dia: desenvolver funcionalidades, corrigir bugs, escrever testes e documentar. Stack principal: python, machine learning, dados, sql.",
+    "publicada_dias_atras": 28,
+    "simulada": true
+  }
+]

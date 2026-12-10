@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>trilha-vagas — seu agente de candidaturas</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="logo">trilha<span>-vagas</span></div>
+    <div class="agent-status" id="agentStatus">Agente ativo · carregando vagas…</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="kicker">Seu agente caçou vagas hoje</div>
+        <h1 id="headline">Carregando…</h1>
+        <p class="sub">O agente varre o catálogo, descarta o que não combina com seu perfil e traz só o que faz sentido — ranqueado por aderência, com o motivo de cada recomendação. Você só clica em candidatar-se.</p>
+        <div class="counters" id="counters"></div>
+        <div class="filters" id="filters" aria-label="Filtros do perfil"></div>
+      </div>
+      <article class="best" id="bestCard" aria-live="polite"></article>
+    </section>
+
+    <section class="feedwrap">
+      <h2>As próximas do ranking <small>o agente já leu, pontuou e ordenou</small></h2>
+      <div class="grid" id="feedGrid"></div>
+      <div class="filtered" id="filteredExample"></div>
+    </section>
+
+    <section class="strip" id="candidaturas">
+      <div class="panel">
+        <h3>Minhas candidaturas <span id="appsCount"></span></h3>
+        <div id="apps"></div>
+      </div>
+      <div class="panel">
+        <h3>Próximos passos</h3>
+        <ul class="next" id="nextSteps"></ul>
+      </div>
+    </section>
+
+    <footer class="honest" id="honesty"></footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
